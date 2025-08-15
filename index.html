@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Crypto — Harga, Berita & Analisis</title>
+  <meta name="description" content="Data Crypto: harga live, berita terbaru, analisis pasar, dan panduan pemula Bitcoin, Ethereum, dan altcoin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f1a;--card:#121826;--muted:#7c8aa0;--text:#e6eef8;--accent:#62d2a2;--accent2:#7aa2ff;--border:#1e293b
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial,"Apple Color Emoji","Segoe UI Emoji"}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{position:sticky;top:0;z-index:50;background:rgba(11,15,26,.7);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--border)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+    .brand-badge{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#05161a;font-weight:800}
+    .menu{display:flex;gap:18px}
+    .menu a{color:var(--muted);font-weight:500}
+    .menu a:hover{color:var(--text)}
+    .btn{padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:#0f1523;color:var(--text);font-weight:600}
+    .btn:hover{border-color:#2b3953}
+    .hero{padding:56px 0 20px;border-bottom:1px solid var(--border);background:radial-gradient(1200px 500px at 70% -10%,rgba(122,162,255,.15),transparent)}
+    .hero h1{font-size:36px;line-height:1.15;margin:0 0 12px}
+    .hero p{margin:0 0 22px;color:var(--muted);max-width:720px}
+    .grid{display:grid;gap:20px}
+    @media(min-width:900px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .muted{color:var(--muted)}
+    .section{padding:30px 0}
+    .section h2{font-size:24px;margin:0 0 14px}
+    .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:12px}
+    .footer{border-top:1px solid var(--border);padding:24px 0;color:var(--muted)}
+    .tag{display:inline-block;margin-right:8px;margin-bottom:8px;padding:6px 10px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:12px}
+    .list{display:flex;flex-direction:column;gap:12px}
+    .list a{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:#0f1523}
+    .list a span{color:var(--muted)}
+    .subscribe{display:flex;gap:10px}
+    .input{flex:1;min-width:0;background:#0f1523;border:1px solid var(--border);border-radius:12px;padding:12px 14px;color:var(--text)}
+    .input::placeholder{color:#6b7c96}
+    .small{font-size:12px;color:var(--muted)}
+    .tv-wrap{border-radius:14px;overflow:hidden;border:1px solid var(--border)}
+  </style>
+</head>
+<body>
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-badge">₿</span>
+        <span>Data Crypto</span>
+      </a>
+      <nav class="menu">
+        <a href="#harga">Harga</a>
+        <a href="#berita">Berita</a>
+        <a href="#analisis">Analisis</a>
+        <a href="#panduan">Panduan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="btn" href="#subscribe">Berlangganan</a>
+    </div>
+  </header>  <!-- Hero -->  <section class="hero">
+    <div class="container">
+      <span class="badge">💹 Data real-time & insight pemula</span>
+      <h1>Harga Live, Berita, & Analisis Crypto<br/> dalam satu tempat</h1>
+      <p>Ikuti pergerakan Bitcoin, Ethereum, XRP, dan altcoin. Baca analisis pasar harian, panduan pemula, serta berita terkurasi untuk keputusan yang lebih yakin.</p>
+    </div>
+  </section>  <!-- TradingView Ticker Tape -->  <section id="harga" class="section">
+    <div class="container">
+      <h2>Harga Live</h2>
+      <p class="muted" style="margin-bottom:12px">Widget harga real-time: BTC, ETH, XRP, BNB, SOL, ADA.</p>
+      <div class="tv-wrap">
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+          {
+            "symbols": [
+              {"proName": "BINANCE:BTCUSDT", "title": "BTC/USDT"},
+              {"proName": "BINANCE:ETHUSDT", "title": "ETH/USDT"},
+              {"proName": "BINANCE:XRPUSDT", "title": "XRP/USDT"},
+              {"proName": "BINANCE:BNBUSDT", "title": "BNB/USDT"},
+              {"proName": "BINANCE:SOLUSDT", "title": "SOL/USDT"},
+              {"proName": "BINANCE:ADAUSDT", "title": "ADA/USDT"}
+            ],
+            "colorTheme": "dark",
+            "isTransparent": true,
+            "displayMode": "adaptive",
+            "locale": "id"
+          }
+          </script>
+        </div>
+      </div><div class="grid grid-3" style="margin-top:20px">
+    <div class="card">
+      <h3>Ringkasan BTC</h3>
+      <div class="tradingview-widget-container" style="height:280px">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+        {
+          "symbol": "BINANCE:BTCUSDT",
+          "width": "100%",
+          "height": "260",
+          "locale": "id",
+          "dateRange": "1M",
+          "colorTheme": "dark",
+          "isTransparent": true,
+          "autosize": true
+        }
+        </script>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Ringkasan ETH</h3>
+      <div class="tradingview-widget-container" style="height:280px">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+        {
+          "symbol": "BINANCE:ETHUSDT",
+          "width": "100%",
+          "height": "260",
+          "locale": "id",
+          "dateRange": "1M",
+          "colorTheme": "dark",
+          "isTransparent": true,
+          "autosize": true
+        }
+        </script>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Ringkasan XRP</h3>
+      <div class="tradingview-widget-container" style="height:280px">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
+        {
+          "symbol": "BINANCE:XRPUSDT",
+          "width": "100%",
+          "height": "260",
+          "locale": "id",
+          "dateRange": "1M",
+          "colorTheme": "dark",
+          "isTransparent": true,
+          "autosize": true
+        }
+        </script>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </section>  <!-- Berita -->  <section id="berita" class="section">
+    <div class="container">
+      <h2>Berita Terkini</h2>
+      <p class="muted">Kurasikan 3–5 berita penting per hari. Tambahkan sumber dan rangkuman singkat.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>ETF Bitcoin Spot Catat Arus Masuk Baru</h3>
+          <p class="muted">Ringkasan singkat 2–3 kalimat tentang apa yang terjadi, mengapa penting untuk pasar.</p>
+          <a class="btn" style="margin-top:10px" href="#">Baca Sumber</a>
+        </article>
+        <article class="card">
+          <h3>Pembaruan Jaringan Ethereum</h3>
+          <p class="muted">Highlight perubahan teknis dan dampaknya pada biaya transaksi atau kecepatan.</p>
+          <a class="btn" style="margin-top:10px" href="#">Baca Sumber</a>
+        </article>
+        <article class="card">
+          <h3>Regulasi Crypto di Indonesia</h3>
+          <p class="muted">Catat kebijakan terbaru Bappebti/OJK dan implikasinya untuk investor ritel.</p>
+          <a class="btn" style="margin-top:10px" href="#">Baca Sumber</a>
+        </article>
+      </div>
+    </div>
+  </section>  <!-- Analisis -->  <section id="analisis" class="section">
+    <div class="container">
+      <h2>Analisis Pasar</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Analisis BTC: Area Support & Resistance</h3>
+          <p class="muted">Gunakan timeframe 4H/1D. Sertakan level kunci, skenario bullish/bearish, dan rencana entry/exit untuk edukasi.</p>
+          <div style="height: 320px" class="tv-wrap">
+            <div class="tradingview-widget-container__widget"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+            {
+              "symbols": [["BINANCE:BTCUSDT|1D"]],
+              "chartType": "candlesticks",
+              "colorTheme": "dark",
+              "isTransparent": true,
+              "locale": "id",
+              "height": "300"
+            }
+            </script>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Analisis ETH: Trend & Momentum</h3>
+          <p class="muted">Bahas MA/RSI/MACD dan konfirmasi volume. Tambahkan catatan manajemen risiko.</p>
+          <div style="height: 320px" class="tv-wrap">
+            <div class="tradingview-widget-container__widget"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+            {
+              "symbols": [["BINANCE:ETHUSDT|1D"]],
+              "chartType": "candlesticks",
+              "colorTheme": "dark",
+              "isTransparent": true,
+              "locale": "id",
+              "height": "300"
+            }
+            </script>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>  <!-- Panduan -->  <section id="panduan" class="section">
+    <div class="container">
+      <h2>Panduan Pemula</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Cara Membeli Crypto dengan Aman</h3>
+          <p class="muted">Langkah demi langkah KYC, deposit, dan order pertama di exchange teregulasi.</p>
+          <div>
+            <span class="tag">Keamanan</span>
+            <span class="tag">Exchange</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Menyimpan Aset: CEX vs Wallet</h3>
+          <p class="muted">Perbandingan dompet panas/dingin, seed phrase, dan best practice.</p>
+          <div>
+            <span class="tag">Wallet</span>
+            <span class="tag">Self-custody</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Dasar Analisis Teknikal</h3>
+          <p class="muted">Support-resistance, tren, dan indikator populer untuk pemula.</p>
+          <div>
+            <span class="tag">TA</span>
+            <span class="tag">Edukasi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- Subscribe / Kontak -->  <section id="subscribe" class="section">
+    <div class="container">
+      <h2>Berlangganan & Kontak</h2>
+      <p class="muted">Dapatkan ringkasan harga & berita penting ke email kamu. (Gunakan Formspree/Mailchimp untuk memproses formulir ini.)</p>
+      <form class="subscribe card" action="https://formspree.io/f/your-id" method="POST">
+        <input class="input" type="email" name="email" placeholder="Email kamu" required />
+        <button class="btn" type="submit">Langganan</button>
+      </form><div id="kontak" class="card" style="margin-top:20px">
+    <h3>Kontak</h3>
+    <div class="list">
+      <a href="mailto:halo@datacrypto.id">Email <span>halo@datacrypto.id</span></a>
+      <a href="https://t.me/yourchannel" target="_blank" rel="noopener">Telegram <span>@yourchannel</span></a>
+      <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram <span>@yourhandle</span></a>
+    </div>
+    <p class="small" style="margin-top:10px">Ganti tautan di atas dengan akun kamu.</p>
+  </div>
+</div>
+
+  </section>  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <span>© <span id="y"></span> Data Crypto</span>
+      <span class="small">Disclaimer: Konten untuk edukasi, bukan saran finansial.</span>
+    </div>
+  </footer>  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script></body>
+</html>
